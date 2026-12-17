@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Silvia Joe W 
 
-<!--
-**silviajoew/silviajoew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**M.Sc. Data Science Student** | Bengaluru, India  
+Building end-to-end solutions across **Generative AI**, **Machine Learning**, and **Business Intelligence**.
 
-Here are some ideas to get you started:
+###  Tech Stack
+- **Languages:** Python, SQL
+- **ML & AI:** Scikit-learn, XGBoost, TensorFlow, Google Gemini API, Streamlit
+- **Data & BI:** Pandas, NumPy, Power BI, Excel, Tableau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  Connect with me
+- [LinkedIn](https://linkedin.com/in/silvia-joe-w-854b65376)
+```[cite: 6, 7]
+
+That's it! Once you save that, your GitHub profile is completely ready to share on resumes and LinkedIn.
